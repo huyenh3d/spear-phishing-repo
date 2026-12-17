@@ -1,0 +1,48 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.xml
+
+# Local secrets and environment-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local logs and private/raw data
+logs/
+backend/logs/
+data/raw/
+data/private/
+datasets/private/
+
+# Model checkpoints and weight files (too large for normal GitHub uploads).
+# Keep configs/tokenizers tracked; store weights with Git LFS or a model registry.
+backend/models/**/checkpoints/
+backend/models/**/*.safetensors
+backend/models/**/*.pt
+backend/models/**/*.pth
+backend/models/**/*.bin
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

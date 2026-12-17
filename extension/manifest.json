@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Spear Phishing Detector MVP",
+  "version": "0.1.2",
+  "description": "Phân tích thử nghiệm email đang mở trong Gmail qua FastAPI localhost.",
+  "host_permissions": ["http://127.0.0.1:8000/*"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [
+    {"matches": ["https://mail.google.com/*"], "js": ["content.js"], "run_at": "document_idle"}
+  ]
+}

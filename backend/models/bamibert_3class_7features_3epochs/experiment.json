@@ -1,0 +1,37 @@
+{
+  "base_model": "Qualcomm-AI-Research/BamiBERT",
+  "max_len": 2048,
+  "mask_addresses": true,
+  "mask_metadata_addresses": false,
+  "feature_fields": [
+    "from_name",
+    "sender_email",
+    "to",
+    "subject",
+    "body",
+    "urls",
+    "attachments"
+  ],
+  "epochs": 8,
+  "seed": 42,
+  "label2id": {
+    "legit": 0,
+    "phishing": 1,
+    "spear_phishing": 2
+  },
+  "label_merge": {
+    "legit_context": "legit"
+  },
+  "split_stratification": "source_label_4class",
+  "test_metrics": {
+    "test_loss": 0.06857819855213165,
+    "test_accuracy": 0.9902173913043478,
+    "test_macro_f1": 0.9905831868663194,
+    "test_legit_recall": 0.9908952959028832,
+    "test_spear_recall": 0.9961240310077519,
+    "test_spear_f1": 0.995159728944821,
+    "test_runtime": 62.5505,
+    "test_samples_per_second": 29.416,
+    "test_steps_per_second": 1.839
+  }
+}

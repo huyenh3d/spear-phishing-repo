@@ -1,0 +1,8 @@
+[
+  {"category": "valid_verified", "url": "https://example.com", "expected_risk": "No Signal"},
+  {"category": "phishing_verified", "url": "https://allegro.pi-48915.lat", "expected_risk": "High Risk", "expected_signal": "blacklist_url_match"},
+  {"category": "homograph", "url": "https://sαmple.test", "expected_risk": "Suspicious", "expected_signal": "visual_homograph"},
+  {"category": "typosquatting", "url": "https://moddern.test", "expected_risk": "Suspicious", "expected_signal": "near_spelling"},
+  {"category": "impersonation", "url": "https://modern.test.unrelated.test", "expected_risk": "Suspicious", "expected_signal": "protected_domain_in_subdomain"},
+  {"category": "valid_abnormal_structure", "url": "https://example.com:8443/help", "expected_risk": "No Signal", "expected_signal": "nondefault_port"}
+]

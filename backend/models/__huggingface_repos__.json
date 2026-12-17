@@ -1,0 +1,1 @@
+{"repos": [{"repoId": "Qualcomm-AI-Research/BamiBERT", "repoType": "model", "commitHash": "57bc1340debbe4e348ec549047a763caebe4a977", "filePaths": ["config.json", "tokenizer_config.json", "model.safetensors", "tokenizer.json", "special_tokens_map.json"]}]}

@@ -1,0 +1,10 @@
+{
+  "description": "Manually curated reference domains used to identify possible brand impersonation; not a domain reputation allowlist.",
+  "domains": [
+    {"organization": "Modern demo", "domain": "modern.test"},
+    {"organization": "Sample demo", "domain": "sample.test"},
+    {"organization": "Example demo", "domain": "example.com"},
+    {"organization": "Microsoft", "domain": "microsoft.com"},
+    {"organization": "TikTok", "domain": "tiktok.com"}
+  ]
+}

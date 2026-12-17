@@ -1,0 +1,11 @@
+{
+  "description": "Manually curated reference domains used only to identify brand impersonation; not a domain reputation allowlist.",
+  "domains": [
+    {"organization": "Google", "domain": "google.com"},
+    {"organization": "Microsoft", "domain": "microsoft.com"},
+    {"organization": "TikTok", "domain": "tiktok.com"},
+    {"organization": "OpenAI", "domain": "openai.com"},
+    {"organization": "Cloudflare", "domain": "cloudflare.com"},
+    {"organization": "MongoDB", "domain": "mongodb.com"}
+  ]
+}
