@@ -13,8 +13,6 @@ Model được tải offline từ `backend/models/bamibert_3class_7features_3epo
 Cấu hình tiền xử lý lấy từ `experiment.json`. Mặc định CPU; có thể đặt
 `$env:BAMIBERT_DEVICE = "cuda"` nếu đã có PyTorch/CUDA phù hợp.
 Kiểm tra http://127.0.0.1:8000/health và http://127.0.0.1:8000/docs.
-`main:app` vẫn là bản MOCK cũ; không dùng để chạy model thật.
-`main_bamibert_debug:app` là alias của backend mới, không còn xử lý hai tầng.
 
 ## Chrome
 
